@@ -1,7 +1,7 @@
 {
     "version":  "2026.12.07.1743",
-    "updatedAt":  "2026-12-07T17:43:08.7472578+07:00",
-    "notes":  "fix max 10 player ",
+    "updatedAt":  "2026-12-07T17:43:27.8308076+07:00",
+    "notes":  "Server patch 2026.12.07.1743",
     "patchUrl":  "https://raw.githubusercontent.com/TTPzZ/Auto_Update_NRO/main/patch.zip",
     "sha256":  "3504c9d97ca9f0dc06f04dbee5639d931bb375d9e248de3e885de6a6539d4930",
     "files":  [
