@@ -1,0 +1,8 @@
+# Danh sach cac file .class trong eval-classes/ se duoc dong goi vao patch.zip
+# Moi dong la duong dan tuong doi ben trong VIAM-Server/eval-classes/
+nro/models/combine/DapDoKichHoat.class
+nro/models/data/DataGame.class
+nro/models/data/ViamHostGuard.class
+nro/models/mob/Mob.class
+nro/models/server/Manager.class
+nro/models/shop/ShopService.class

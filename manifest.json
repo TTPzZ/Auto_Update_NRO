@@ -1,0 +1,15 @@
+{
+    "version":  "2026.12.07-v5-full",
+    "updatedAt":  "2026-12-07T13:16:52.5926400+07:00",
+    "notes":  "Fix Toppo + Host Guard + Drop x2 Cold + Gacha TS 100% + Chan mua Thoi vang bang vang",
+    "patchUrl":  "https://raw.githubusercontent.com/TTPzZ/Auto_Update_NRO/main/patch.zip",
+    "sha256":  "0f48580bfba6dd776b945b635247eecc1750d537a85fa3c2d3c39e1a2f80e634",
+    "files":  [
+                  "eval-classes/nro/models/combine/DapDoKichHoat.class",
+                  "eval-classes/nro/models/data/DataGame.class",
+                  "eval-classes/nro/models/data/ViamHostGuard.class",
+                  "eval-classes/nro/models/mob/Mob.class",
+                  "eval-classes/nro/models/server/Manager.class",
+                  "eval-classes/nro/models/shop/ShopService.class"
+              ]
+}

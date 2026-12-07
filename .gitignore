@@ -1,0 +1,6 @@
+host-settings.json
+Config.properties
+*.dpapi
+*.log
+*.tmp
+*.bak
