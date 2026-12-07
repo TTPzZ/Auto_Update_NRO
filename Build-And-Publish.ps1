@@ -124,6 +124,11 @@ if (!$NoCommit) {
         }
 
         if (!$NoPush) {
+            $remoteHead = & git ls-remote --heads origin main
+            if ($LASTEXITCODE -eq 0 -and $remoteHead) {
+                & git pull --rebase --autostash origin main
+                if ($LASTEXITCODE -ne 0) { throw "git pull --rebase failed with exit code $LASTEXITCODE" }
+            }
             & git push -u origin main
             if ($LASTEXITCODE -ne 0) { throw "git push failed with exit code $LASTEXITCODE" }
             Write-Host 'Pushed to origin/main successfully.'
