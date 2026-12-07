@@ -1,6 +1,6 @@
 # Auto_Update_NRO
 
-Kho lưu trữ gói vá `.class` nhẹ cho server VIAM v5 (chỉ chứa file `.class` trong `eval-classes/`, tuyệt đối không chứa cấu hình DB, mật khẩu hay thông tin bí mật).
+Kho lưu trữ gói vá `.class` nhẹ cho server VIAM (chỉ chứa file `.class` trong `eval-classes/`, tuyệt đối không chứa cấu hình DB, mật khẩu hay thông tin bí mật).
 
 ## Thành phần
 - `manifest.json`: Phiên bản hiện tại, ghi chú, danh sách file và mã kiểm tra `sha256`.
