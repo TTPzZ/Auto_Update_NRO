@@ -1,9 +1,9 @@
 {
-    "version":  "2026.12.08.1708",
-    "updatedAt":  "2026-12-08T17:08:43.1206640+07:00",
-    "notes":  "Server patch 2026.12.08.1708",
+    "version":  "2026.12.08.2049",
+    "updatedAt":  "2026-12-08T20:49:49.8581868+07:00",
+    "notes":  "Fix Tay Sach Cap 2 (BaHatMit case 111) + Sach Cap 1 du 3 dong \u0026 Cap 2 du 4 dong",
     "patchUrl":  "https://raw.githubusercontent.com/TTPzZ/Auto_Update_NRO/main/patch.zip",
-    "sha256":  "e65cdbeea655800019ecd419c9930c2918944a35b81a3e8e9799b47397625323",
+    "sha256":  "1db575bf79949559b1f6206d72830362a5d8e6e3859a88b00c0f1316966dee81",
     "files":  [
                   "eval-classes/nro/models/combine/DapDoKichHoat.class",
                   "eval-classes/nro/models/data/DataGame.class",
