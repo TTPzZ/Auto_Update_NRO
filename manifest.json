@@ -1,9 +1,9 @@
 {
-    "version":  "2026.12.08.2049",
-    "updatedAt":  "2026-12-08T20:49:49.8581868+07:00",
-    "notes":  "Fix Tay Sach Cap 2 (BaHatMit case 111) + Sach Cap 1 du 3 dong \u0026 Cap 2 du 4 dong",
+    "version":  "2026.12.08.2112",
+    "updatedAt":  "2026-12-08T21:12:02.9101065+07:00",
+    "notes":  "Dieu chinh ti le Sach Tuyet Ky: dong thuong 3-10%, dong 4 VIP 6-15% (random deu)",
     "patchUrl":  "https://raw.githubusercontent.com/TTPzZ/Auto_Update_NRO/main/patch.zip",
-    "sha256":  "1db575bf79949559b1f6206d72830362a5d8e6e3859a88b00c0f1316966dee81",
+    "sha256":  "1238872f65bb001d27a8fe36e0f4784647df4bdc8a003d35c11a933646a306d0",
     "files":  [
                   "eval-classes/nro/models/combine/DapDoKichHoat.class",
                   "eval-classes/nro/models/data/DataGame.class",
