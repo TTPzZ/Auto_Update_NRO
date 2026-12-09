@@ -44,7 +44,6 @@ nro/models/services/Service.class
 nro/models/shop/ClanShopPetHelper.class
 nro/models/shop/SantaConDauHelper.class
 nro/models/shop/ShopService.class
-nro/models/mob_bigboss/ClanBossHelper$ClanGiftOffer.class
 nro/models/mob_bigboss/ClanBossHelper$ClanRaidState.class
 nro/models/mob_bigboss/ClanBossHelper$RewardBreakdown.class
 nro/models/mob_bigboss/ClanBossHelper.class

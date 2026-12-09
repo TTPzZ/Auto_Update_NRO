@@ -1,9 +1,9 @@
 {
-    "version":  "2026.12.09.1315",
-    "updatedAt":  "2026-12-09T13:15:56.6344944+07:00",
-    "notes":  "Boss Bang Hoi 2.0 + Clan Shop Pet upgrade (+5%, 2 hidden stats) + VIP Capsule Exchange",
+    "version":  "2026.12.09.1504",
+    "updatedAt":  "2026-12-09T15:04:41.8919593+07:00",
+    "notes":  "Server patch 2026.12.09.1504",
     "patchUrl":  "https://raw.githubusercontent.com/TTPzZ/Auto_Update_NRO/main/patch.zip",
-    "sha256":  "0f78b9fab94a68b294462de36a771ae39ce26a3d10f40ded75c61b5438e0b927",
+    "sha256":  "ee1efb5a026ec9635008c620cf4ea33455deba6c52735624a24a1afa1cd4314e",
     "files":  [
                   "eval-classes/nro/models/combine/DapDoKichHoat.class",
                   "eval-classes/nro/models/data/DataGame.class",
@@ -49,7 +49,6 @@
                   "eval-classes/nro/models/shop/ClanShopPetHelper.class",
                   "eval-classes/nro/models/shop/SantaConDauHelper.class",
                   "eval-classes/nro/models/shop/ShopService.class",
-                  "eval-classes/nro/models/mob_bigboss/ClanBossHelper$ClanGiftOffer.class",
                   "eval-classes/nro/models/mob_bigboss/ClanBossHelper$ClanRaidState.class",
                   "eval-classes/nro/models/mob_bigboss/ClanBossHelper$RewardBreakdown.class",
                   "eval-classes/nro/models/mob_bigboss/ClanBossHelper.class",
