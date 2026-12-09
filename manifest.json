@@ -1,9 +1,9 @@
 {
-    "version":  "2026.12.09.1620",
-    "updatedAt":  "2026-12-09T16:20:35.9190463+07:00",
-    "notes":  "Server patch 2026.12.09.1620",
+    "version":  "2026.12.09.1626",
+    "updatedAt":  "2026-12-09T16:26:13.1805400+07:00",
+    "notes":  "Server patch 2026.12.09.1626",
     "patchUrl":  "https://raw.githubusercontent.com/TTPzZ/Auto_Update_NRO/main/patch.zip",
-    "sha256":  "29edb29931c15294119d969c848e13292654a3de81092fc8257838af3699fd56",
+    "sha256":  "ec537df9fff85fd9c184fc3a0de46312775df8b016bf47bca06ff62345fccfbb",
     "files":  [
                   "eval-classes/nro/models/combine/DapDoKichHoat.class",
                   "eval-classes/nro/models/data/DataGame.class",
