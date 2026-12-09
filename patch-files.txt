@@ -4,8 +4,10 @@ nro/models/combine/DapDoKichHoat.class
 nro/models/data/DataGame.class
 nro/models/data/ViamHostGuard.class
 nro/models/mob/Mob.class
+nro/models/server/Command.class
 nro/models/server/Manager.class
 nro/models/server/ServerManager.class
+nro/models/server/ViamAutoRestartHelper.class
 nro/models/boss/Boss.class
 nro/models/boss/MajinBuuTowerFixHelper.class
 nro/models/boss/MajinBuu_12h/BuiBui.class
