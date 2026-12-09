@@ -38,8 +38,10 @@ nro/models/npc_list/Santa.class
 nro/models/npc_list/ToSuKaio.class
 nro/models/npc_list/TruongLaoGuru.class
 nro/models/npc_list/Whis.class
+nro/models/player/EffectSkin.class
 nro/models/player/KOLProgressData.class
 nro/models/player/NPoint.class
+nro/models/player/TrainArmorHelper.class
 nro/models/services/OpenPowerService.class
 nro/models/services/PowerLimitExpansionHelper.class
 nro/models/services/Service.class
