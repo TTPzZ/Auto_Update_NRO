@@ -1,9 +1,9 @@
 {
-    "version":  "2026.12.09.1626",
-    "updatedAt":  "2026-12-09T16:26:13.1805400+07:00",
-    "notes":  "Server patch 2026.12.09.1626",
+    "version":  "2026.12.09.1955",
+    "updatedAt":  "2026-12-09T19:55:29.2147381+07:00",
+    "notes":  "Dai Chien Bang 5 Tru v2.2 (5 map rieng, khoa cong, mui ten chi huong, keo co Message 20), Noi Tai \u0026 Hao Quang Bang tai Giu Ma Dau Bo, fix Trai Dat DCTT/CC khong bi ne",
     "patchUrl":  "https://raw.githubusercontent.com/TTPzZ/Auto_Update_NRO/main/patch.zip",
-    "sha256":  "ec537df9fff85fd9c184fc3a0de46312775df8b016bf47bca06ff62345fccfbb",
+    "sha256":  "cf3af9b26c2d05a94fa6f59f7570af13aede2d5a0d1a4ee97c6a1720744464b0",
     "files":  [
                   "eval-classes/nro/models/combine/DapDoKichHoat.class",
                   "eval-classes/nro/models/data/DataGame.class",
@@ -57,6 +57,19 @@
                   "eval-classes/nro/models/mob_bigboss/ClanBossHelper$RewardBreakdown.class",
                   "eval-classes/nro/models/mob_bigboss/ClanBossHelper.class",
                   "eval-classes/nro/models/mob_bigboss/GauTuongCuop.class",
-                  "eval-classes/nro/models/npc_list/GiuMaDauBo.class"
+                  "eval-classes/nro/models/npc_list/GiuMaDauBo.class",
+                  "eval-classes/nro/models/clan/ClanWarService$PendingDraft.class",
+                  "eval-classes/nro/models/clan/ClanWarService$PillarState.class",
+                  "eval-classes/nro/models/clan/ClanWarService$WaitingClanEntry.class",
+                  "eval-classes/nro/models/clan/ClanWarService$WarGuideNpc.class",
+                  "eval-classes/nro/models/clan/ClanWarService$WarMatch.class",
+                  "eval-classes/nro/models/clan/ClanWarService$WarParticipant.class",
+                  "eval-classes/nro/models/clan/ClanWarService.class",
+                  "eval-classes/nro/models/map/Zone.class",
+                  "eval-classes/nro/models/map/service/ChangeMapService.class",
+                  "eval-classes/nro/models/player/Pet.class",
+                  "eval-classes/nro/models/services/PlayerService.class",
+                  "eval-classes/nro/models/services/SkillHitHelper.class",
+                  "eval-classes/nro/models/services/SkillService.class"
               ]
 }

@@ -53,3 +53,16 @@ nro/models/mob_bigboss/ClanBossHelper$RewardBreakdown.class
 nro/models/mob_bigboss/ClanBossHelper.class
 nro/models/mob_bigboss/GauTuongCuop.class
 nro/models/npc_list/GiuMaDauBo.class
+nro/models/clan/ClanWarService$PendingDraft.class
+nro/models/clan/ClanWarService$PillarState.class
+nro/models/clan/ClanWarService$WaitingClanEntry.class
+nro/models/clan/ClanWarService$WarGuideNpc.class
+nro/models/clan/ClanWarService$WarMatch.class
+nro/models/clan/ClanWarService$WarParticipant.class
+nro/models/clan/ClanWarService.class
+nro/models/map/Zone.class
+nro/models/map/service/ChangeMapService.class
+nro/models/player/Pet.class
+nro/models/services/PlayerService.class
+nro/models/services/SkillHitHelper.class
+nro/models/services/SkillService.class
