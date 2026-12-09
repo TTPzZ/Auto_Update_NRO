@@ -1,0 +1,83 @@
+name: Build Clean VIAM iOS IPA
+
+on:
+  push:
+    branches:
+      - ios-clean-build
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-ipa:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout ios-clean-build
+        uses: actions/checkout@v4
+
+      - name: Reassemble and verify Xcode archive
+        run: |
+          cat ios-build/xcode.tar.gz.part* > xcode.tar.gz
+          shasum -a 256 -c ios-build/sha256.txt
+          tar -xzf xcode.tar.gz
+          rm -f xcode.tar.gz
+
+      - name: Fix script line endings and permissions
+        run: |
+          find Build-iOS-Xcode -name "*.sh" -exec sed -i '' 's/\r$//' {} +
+          find Build-iOS-Xcode -name "*.sh" -exec chmod +x {} +
+          chmod +x Build-iOS-Xcode/Il2CppOutputProject/IL2CPP/build/deploy_arm64/il2cpp || true
+          chmod +x Build-iOS-Xcode/Il2CppOutputProject/IL2CPP/build/deploy_arm64/il2cpp-compile || true
+          chmod +x Build-iOS-Xcode/Il2CppOutputProject/IL2CPP/build/deploy_arm64/bee_backend/mac-arm64/bee_backend || true
+          chmod +x Build-iOS-Xcode/Il2CppOutputProject/IL2CPP/build/deploy_x86_64/il2cpp || true
+          chmod +x Build-iOS-Xcode/Il2CppOutputProject/IL2CPP/build/deploy_x86_64/il2cpp-compile || true
+          chmod +x Build-iOS-Xcode/Il2CppOutputProject/IL2CPP/build/deploy_x86_64/bee_backend/mac-x64/bee_backend || true
+
+      - name: Build unsigned iOS app
+        run: |
+          cd Build-iOS-Xcode
+          xcodebuild \
+            -project Unity-iPhone.xcodeproj \
+            -scheme Unity-iPhone \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath ../derived \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            AD_HOC_CODE_SIGNING_ALLOWED=YES \
+            ENABLE_BITCODE=NO \
+            build
+
+      - name: Verify app bundle and package IPA
+        run: |
+          ls -la derived/Build/Products/Release-iphoneos/
+          APP_PATH=$(find derived/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -n 1)
+          test -n "$APP_PATH"
+          echo "Found APP: $APP_PATH"
+          test -d "$APP_PATH/Frameworks/UnityFramework.framework"
+          test -f "$APP_PATH/Info.plist"
+          mkdir -p ipa_stage/Payload
+          cp -R "$APP_PATH" ipa_stage/Payload/
+          cd ipa_stage
+          zip -r -y ../VIAM-iOS-Clean.ipa Payload
+          cd ..
+          ls -lh VIAM-iOS-Clean.ipa
+          shasum -a 256 VIAM-iOS-Clean.ipa
+
+      - name: Upload IPA workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: VIAM-iOS-Clean-ipa
+          path: VIAM-iOS-Clean.ipa
+          retention-days: 30
+
+      - name: Publish GitHub Release ios-clean-latest
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ios-clean-latest
+          name: VIAM iOS Clean (No Mods)
+          body: "Clean VIAM iOS build (no custom mods, keeps default server tools + auto Cloudflare tunnel)."
+          files: VIAM-iOS-Clean.ipa
+          prerelease: false
