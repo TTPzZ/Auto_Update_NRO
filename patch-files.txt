@@ -66,3 +66,4 @@ nro/models/player/Pet.class
 nro/models/services/PlayerService.class
 nro/models/services/SkillHitHelper.class
 nro/models/services/SkillService.class
+nro/models/services_dungeon/RedRibbonHQService.class

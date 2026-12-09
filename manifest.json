@@ -1,9 +1,9 @@
 {
-    "version":  "2026.12.09.1955",
-    "updatedAt":  "2026-12-09T19:55:29.2147381+07:00",
-    "notes":  "Dai Chien Bang 5 Tru v2.2 (5 map rieng, khoa cong, mui ten chi huong, keo co Message 20), Noi Tai \u0026 Hao Quang Bang tai Giu Ma Dau Bo, fix Trai Dat DCTT/CC khong bi ne",
+    "version":  "2026.12.09.2326",
+    "updatedAt":  "2026-12-09T23:26:45.1794445+07:00",
+    "notes":  "Them lenh Admin xemhost/aihost/online va sua loi khong vao lai duoc Doanh Trai Doc Nhan",
     "patchUrl":  "https://raw.githubusercontent.com/TTPzZ/Auto_Update_NRO/main/patch.zip",
-    "sha256":  "cf3af9b26c2d05a94fa6f59f7570af13aede2d5a0d1a4ee97c6a1720744464b0",
+    "sha256":  "5949facde31bd39368caa623ac1103abee229502cdbbe5e9e7631459ea8d7b34",
     "files":  [
                   "eval-classes/nro/models/combine/DapDoKichHoat.class",
                   "eval-classes/nro/models/data/DataGame.class",
@@ -70,6 +70,7 @@
                   "eval-classes/nro/models/player/Pet.class",
                   "eval-classes/nro/models/services/PlayerService.class",
                   "eval-classes/nro/models/services/SkillHitHelper.class",
-                  "eval-classes/nro/models/services/SkillService.class"
+                  "eval-classes/nro/models/services/SkillService.class",
+                  "eval-classes/nro/models/services_dungeon/RedRibbonHQService.class"
               ]
 }
