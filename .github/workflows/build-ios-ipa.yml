@@ -23,10 +23,20 @@ jobs:
           tar -xzf xcode.tar.gz
           rm -f xcode.tar.gz
 
-      - name: Fix script line endings and permissions
+      - name: Fix script line endings, Info.plist, and permissions
         run: |
           find Build-iOS-Xcode -name "*.sh" -exec sed -i '' 's/\r$//' {} +
           find Build-iOS-Xcode -name "*.sh" -exec chmod +x {} +
+          python3 -c '
+          p = "Build-iOS-Xcode/Info.plist"
+          raw = open(p, "rb").read()
+          if raw.startswith(b"\xef\xbb\xbf"):
+              raw = raw[3:]
+          txt = raw.decode("utf-8").replace("PropertyList-1.0.dtd\"[]>", "PropertyList-1.0.dtd\">").replace("\r\n", "\n")
+          open(p, "wb").write(txt.encode("utf-8"))
+          '
+          plutil -lint Build-iOS-Xcode/Info.plist
+          plutil -p Build-iOS-Xcode/Info.plist | grep -E "CFBundleIdentifier|NSAllowsArbitraryLoads|NSLocalNetworkUsageDescription" || true
           chmod +x Build-iOS-Xcode/Il2CppOutputProject/IL2CPP/build/deploy_arm64/il2cpp || true
           chmod +x Build-iOS-Xcode/Il2CppOutputProject/IL2CPP/build/deploy_arm64/il2cpp-compile || true
           chmod +x Build-iOS-Xcode/Il2CppOutputProject/IL2CPP/build/deploy_arm64/bee_backend/mac-arm64/bee_backend || true
