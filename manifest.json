@@ -1,9 +1,9 @@
 {
-    "version":  "2026.12.08.2112",
-    "updatedAt":  "2026-12-08T21:12:02.9101065+07:00",
-    "notes":  "Dieu chinh ti le Sach Tuyet Ky: dong thuong 3-10%, dong 4 VIP 6-15% (random deu)",
+    "version":  "2026.12.09.1315",
+    "updatedAt":  "2026-12-09T13:15:56.6344944+07:00",
+    "notes":  "Boss Bang Hoi 2.0 + Clan Shop Pet upgrade (+5%, 2 hidden stats) + VIP Capsule Exchange",
     "patchUrl":  "https://raw.githubusercontent.com/TTPzZ/Auto_Update_NRO/main/patch.zip",
-    "sha256":  "1238872f65bb001d27a8fe36e0f4784647df4bdc8a003d35c11a933646a306d0",
+    "sha256":  "0f78b9fab94a68b294462de36a771ae39ce26a3d10f40ded75c61b5438e0b927",
     "files":  [
                   "eval-classes/nro/models/combine/DapDoKichHoat.class",
                   "eval-classes/nro/models/data/DataGame.class",
@@ -46,7 +46,14 @@
                   "eval-classes/nro/models/services/OpenPowerService.class",
                   "eval-classes/nro/models/services/PowerLimitExpansionHelper.class",
                   "eval-classes/nro/models/services/Service.class",
+                  "eval-classes/nro/models/shop/ClanShopPetHelper.class",
                   "eval-classes/nro/models/shop/SantaConDauHelper.class",
-                  "eval-classes/nro/models/shop/ShopService.class"
+                  "eval-classes/nro/models/shop/ShopService.class",
+                  "eval-classes/nro/models/mob_bigboss/ClanBossHelper$ClanGiftOffer.class",
+                  "eval-classes/nro/models/mob_bigboss/ClanBossHelper$ClanRaidState.class",
+                  "eval-classes/nro/models/mob_bigboss/ClanBossHelper$RewardBreakdown.class",
+                  "eval-classes/nro/models/mob_bigboss/ClanBossHelper.class",
+                  "eval-classes/nro/models/mob_bigboss/GauTuongCuop.class",
+                  "eval-classes/nro/models/npc_list/GiuMaDauBo.class"
               ]
 }

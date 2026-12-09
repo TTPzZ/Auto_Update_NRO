@@ -41,5 +41,12 @@ nro/models/player/NPoint.class
 nro/models/services/OpenPowerService.class
 nro/models/services/PowerLimitExpansionHelper.class
 nro/models/services/Service.class
+nro/models/shop/ClanShopPetHelper.class
 nro/models/shop/SantaConDauHelper.class
 nro/models/shop/ShopService.class
+nro/models/mob_bigboss/ClanBossHelper$ClanGiftOffer.class
+nro/models/mob_bigboss/ClanBossHelper$ClanRaidState.class
+nro/models/mob_bigboss/ClanBossHelper$RewardBreakdown.class
+nro/models/mob_bigboss/ClanBossHelper.class
+nro/models/mob_bigboss/GauTuongCuop.class
+nro/models/npc_list/GiuMaDauBo.class
